@@ -1,6 +1,6 @@
 cask "baton" do
-  version "0.4.11"
-  sha256 "4c3c080fad7507d88eb37e500bc0cd2ea8b94729c74e220f8cc1091dfe4fea8d"
+  version "0.4.12"
+  sha256 "deba345885ee3a7d02132814e0cb325895599a201af3216911115524b3cd5a62"
 
   url "https://github.com/NoahSmo/Baton/releases/download/v#{version}/Guru-#{version}.zip"
   name "Guru"
